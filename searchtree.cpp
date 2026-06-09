@@ -100,4 +100,14 @@ void inorder(Node *ptr)
     }
 
     // PENTING: Fungsi preorder dan postorder dimasukkan ke dalam kelas BinaryTree
-};  
+ void preorder(Node *ptr)
+    {
+        if (ptr == nullptr)
+            return;
+
+        cout << ptr->info << " ";
+        preorder(ptr->lefthild);
+        preorder(ptr->rightchild);
+    }
+
+};
