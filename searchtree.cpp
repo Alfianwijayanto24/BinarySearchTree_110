@@ -23,4 +23,9 @@ class BinaryTree
 public:
     Node *ROOT;
     
+BinaryTree()
+    {
+        ROOT = nullptr; // Inisialisasi Root ke Null
+    }
+
 };
