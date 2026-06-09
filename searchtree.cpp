@@ -10,4 +10,11 @@ public:
 Node *rightchild;
 
 
+// Constructor
+    Node()
+    {
+        lefthild = nullptr;   // Inisialisasi left child ke null
+        rightchild = nullptr; // Inisialisasi right child ke null
+    }
 };
+
