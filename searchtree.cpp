@@ -63,4 +63,11 @@ void insert()
         Node *currentNode = nullptr;
         search(x, parent, currentNode);
 
+     // Step 5: Jika parent NULL (pohon kosong)
+        if (parent == nullptr)
+        {
+            ROOT = newNode;
+            return;
+        }
+
     }};
