@@ -70,4 +70,18 @@ void insert()
             return;
         }
 
-    }};
+    // Step 6: Jika nilai lebih kecil dari parent
+        if (x < parent->info)
+        {
+            parent->lefthild = newNode;
+            return;
+        }
+        // Step 7: Jika nilai lebih besar dari parent
+        else if (x > parent->info)
+        {
+            parent->rightchild = newNode;
+            return;
+        }
+    }
+
+};
