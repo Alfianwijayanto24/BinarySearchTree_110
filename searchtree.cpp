@@ -49,4 +49,18 @@ void insert()
         cin >> x;
 
         // Step 1: Alokasi memori untuk node baru
+    Node *newNode = new Node();
+
+        // Step 2: Isi nilai ke field info
+        newNode->info = x;
+
+        // Step 3: Atur left dan right child ke NULL
+        newNode->lefthild = nullptr;
+        newNode->rightchild = nullptr;
+
+        // Step 4: Cari posisi parent node
+        Node *parent = nullptr;
+        Node *currentNode = nullptr;
+        search(x, parent, currentNode);
+
     }};
