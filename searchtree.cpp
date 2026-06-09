@@ -84,4 +84,9 @@ void insert()
         }
     }
 
+bool isEmpty()
+    {
+        return ROOT == nullptr;
+    }
+
 };
