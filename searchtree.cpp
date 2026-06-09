@@ -7,7 +7,4 @@ class Node
 public:
     int info;
     Node *lefthild;   // Tetap menggunakan 'lefthild' sesuai struktur awal Anda
-    Node *rightchild;
-
-
 };
