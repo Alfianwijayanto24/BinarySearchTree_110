@@ -110,4 +110,80 @@ void inorder(Node *ptr)
         preorder(ptr->rightchild);
     }
 
+void postorder(Node *ptr)
+    {
+        if (ptr == nullptr)
+            return;
+
+        postorder(ptr->lefthild);
+        postorder(ptr->rightchild);
+        cout << ptr->info << " ";
+    }
 };
+
+int main()
+{
+    BinaryTree obj;
+    while (true)
+    {
+        cout << "\nMenu:" << endl;
+        cout << "1. Implement insert operation" << endl;
+        cout << "2. Implement inorder traversal" << endl;
+        cout << "3. Implement preorder traversal" << endl;
+        cout << "4. Implement postorder traversal" << endl;
+        cout << "5. Exit" << endl;
+        cout << "\nEnter your choice: ";
+        
+        char ch;
+        cin >> ch;
+        
+        switch (ch)
+        {
+            case '1':
+            {
+                // Berdasarkan gambar dan fungsi insert() Anda yang menggunakan integer:
+                obj.insert();
+                break;
+            }
+            case '2':
+            {
+                if (obj.isEmpty()) {
+                    cout << "Tree is empty" << endl;
+                } else {
+                    obj.inorder(obj.ROOT);
+                    cout << endl;
+                }
+                break;
+            }
+            case '3':
+            {
+                if (obj.isEmpty()) {
+                    cout << "Tree is empty" << endl;
+                } else {
+                    obj.preorder(obj.ROOT);
+                    cout << endl;
+                }
+                break;
+            }
+            case '4':
+            {
+                if (obj.isEmpty()) {
+                    cout << "Tree is empty" << endl;
+                } else {
+                    obj.postorder(obj.ROOT);
+                    cout << endl;
+                }
+                break;
+            }
+            case '5':
+            {
+                return 0;
+            }
+            default:
+            {
+                cout << "Invalid option" << endl;
+                break;
+            }
+        }
+    }
+}
