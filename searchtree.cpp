@@ -42,4 +42,11 @@ void search(int element, Node *&parent, Node *&currentNode)
         }
     }
 
-};
+void insert()
+    {
+        int x;
+        cout << "Masukkan nilai: ";
+        cin >> x;
+
+        // Step 1: Alokasi memori untuk node baru
+    }};
