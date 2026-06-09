@@ -18,3 +18,9 @@ Node *rightchild;
     }
 };
 
+class BinaryTree
+{
+public:
+    Node *ROOT;
+    
+};
