@@ -89,4 +89,15 @@ bool isEmpty()
         return ROOT == nullptr;
     }
 
-};
+void inorder(Node *ptr)
+    {
+        if (ptr == nullptr)
+            return;
+
+        inorder(ptr->lefthild);
+        cout << ptr->info << " ";
+        inorder(ptr->rightchild);
+    }
+
+    // PENTING: Fungsi preorder dan postorder dimasukkan ke dalam kelas BinaryTree
+};  
